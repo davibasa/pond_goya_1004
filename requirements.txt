@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python
+Pillow
+xmltodict
+scipy
+scikit-learn
+jupyter
+notebook
+nbformat
+kagglehub
